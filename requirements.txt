@@ -2,3 +2,4 @@ requests
 pyTelegramBotAPI
 python-telegram-bot
 gtts
+sympy
